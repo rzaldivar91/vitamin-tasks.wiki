@@ -12,5 +12,7 @@ DB_DATABASE=vitamin_tasks
 DB_USERNAME=rzaldivar //change by your username or create
 DB_PASSWORD=rzaldivar91 //change by your password or create
 
+USERNAME = 'rzaldivar'
+USER_EMAIL = 'rzaldivar@correo.com'
 USER_PASSWORD = rzaldivar91
 ```

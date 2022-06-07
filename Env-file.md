@@ -15,4 +15,6 @@ DB_PASSWORD=rzaldivar91 //change by your password or create
 USERNAME = 'rzaldivar'
 USER_EMAIL = 'rzaldivar@correo.com'
 USER_PASSWORD = rzaldivar91
+
+JWT_SECRET=n6Z2ReN0zwElUrEoMtxKqvyRkRy5NpMPkNVtRDcOkkmrdKEOeaIvLS5EbljERRPm
 ```
